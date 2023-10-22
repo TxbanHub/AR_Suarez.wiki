@@ -1,1 +1,2 @@
-Welcome to the GRD_Suarez wiki!
+# Iniciar automáticamente en la ubicación establecida
+git init
