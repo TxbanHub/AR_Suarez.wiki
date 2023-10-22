@@ -56,7 +56,7 @@
 
 ***
 **REPOSITORIO REMOTO**
-* Indicación para subirlo a la rama principal
+* Indicación para subirlo del R. Local al R. remoto
 **`git branch -M main`**
 
 ***
