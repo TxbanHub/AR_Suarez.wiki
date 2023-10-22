@@ -12,3 +12,7 @@
 ***
 * Subir los cambios al repositorio remoto
 **`git push origin main`**
+
+***
+* Permite agregar los cambios al proyecto
+**`git commit -m`**
