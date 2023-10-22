@@ -3,9 +3,7 @@
 **`git init`**
 
 ***
-* Agregar 
-**`git add archivo`**
-***
+
 * Crear repositorio
 **`mkdir nombre_de_la_carpeta`**
 
@@ -21,11 +19,6 @@
 **`git push origin main`**
 
 ***
-
-* Permite agregar los cambios al proyecto
-**`git commit -m`**
-
-***
 * Vincular repositorio local con GitHub
 **`git remote add origin URL..`**
 
@@ -38,3 +31,35 @@
 **`git push origin master`**
 
 ***
+**SUBIR PROYECTO - REPOSITORIO LOCAL**
+* Agregar 
+**`git add archivo`**
+
+***
+* Permite agregar cambios al repositorio
+**`git commit -m "nombre_del_commit"`**
+
+***
+* Email de GitHub
+**`git config --global user.email correo_de_GitHub`**
+
+***
+* Usuario de GitHub
+**`git config --global user.name user_de_GitHub`**
+
+***
+* De nuevo **`git commit -m "nombre_del_commit"`**
+
+***
+**REPOSITORIO REMOTO**
+* Indicación para subirlo a la rama principal
+**`git branch -M main`**
+
+***
+
+* Copiamos el repositorio remoto que nos aparece en GitHub
+**`git remote add origin https://github.com/TxbanHub/AR_Suarez.git`**
+
+***
+* Hacer efectivo los cambios
+**`git push origin main`**
