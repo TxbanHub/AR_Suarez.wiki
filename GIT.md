@@ -16,17 +16,6 @@
 **`git . archivos`**
 
 ***
-
-***
-**CAMBIOS**
-* Subir los cambios al repositorio remoto
-**`git push origin main`**
-
-***
-* Vincular repositorio local con GitHub
-**`git remote add origin URL..`**
-
-***
 * Clonar en GitHub
 **`git clone URL..`**
 
