@@ -16,6 +16,10 @@
 **`git . archivos`**
 
 ***
+* Ver historial de commits (confirmaciones)
+**`git log`**
+
+***
 * Clonar en GitHub
 **`git clone URL..`**
 
