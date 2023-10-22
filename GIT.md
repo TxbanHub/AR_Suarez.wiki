@@ -12,6 +12,10 @@
 **`git status`**
 
 ***
+* Agregar todos los archivos
+**`git . archivos`**
+
+***
 
 ***
 **CAMBIOS**
