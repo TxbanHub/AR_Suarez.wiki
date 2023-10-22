@@ -21,3 +21,11 @@
 ***
 * Permite agregar los cambios al proyecto
 **`git commit -m`**
+
+***
+* Vincular repositorio local con GitHub
+**`git remote add origin URL..`**
+
+***
+* Clonar en GitHub
+**`git clone URL..`**
