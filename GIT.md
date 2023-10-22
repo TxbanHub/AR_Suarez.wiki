@@ -4,12 +4,17 @@
 
 ***
 * Agregar 
-**`git add`**
+**`git add archivo`**
 ***
 * Crear repositorio
 **`mkdir nombre_de_la_carpeta`**
 
 ***
+* Estado del repositorio
+**`git status`**
+
+***
+
 * Subir los cambios al repositorio remoto
 **`git push origin main`**
 
