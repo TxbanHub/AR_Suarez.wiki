@@ -52,7 +52,6 @@
 **`git config --global user.name user_de_GitHub`**
 
 ***
-* De nuevo **`git commit -m "nombre_del_commit"`**
 
 ***
 **REPOSITORIO REMOTO**
