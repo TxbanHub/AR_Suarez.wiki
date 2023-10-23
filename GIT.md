@@ -90,32 +90,6 @@
 
 ***
 
-* Muestra lista de ramas locales
-**`git branch`**
-
-***
-
-* Crear nueva rama
-**`git branch nombre_de_la_rama`**
-
-***
-
-* Cambiar de rama
-**`git checkout nombre_de_la_rama`**
-
-***
-
-* Enviar cambios a la rama (main o master)
-**`git push origin master/main`**
-
-***
-
-* Eliminar rama
-**`git branch -d nombre_de_la_rama`** (con cambios fusionados)      |
-**`git branch -D nombre_de_la_rama`** (con o sin cambios fusionados)
-
-***
-
 * Permite actualizar y enviar los archivos del R. Local al R. Remoto
 **`git push`**
 
