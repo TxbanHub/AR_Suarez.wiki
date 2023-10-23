@@ -85,7 +85,7 @@
 
 ***
 
-* Muestra repositorios remotos vinculados
+* Muestra repositorios remotos vinculados al R. Local
 **`git remote -v`**
 
 ***
