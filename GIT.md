@@ -65,8 +65,18 @@
 
 ***
 
-* Editar archivo
+* Crear un archivo
+**`touch nombre_del_archivo`**
+
+***
+
+* Editar un archivo
 **`nano nombre_del_archivo`**
+
+***
+
+* Eliminar un archivo
+**`git rm nombre_del_archivo`**
 
 ***
 
