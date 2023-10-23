@@ -10,7 +10,7 @@
 
 ***
 
-* Cambiar de rama
+* Movernos de rama
 **`git checkout nombre_de_la_rama`**
 
 ***
