@@ -25,7 +25,7 @@
 
 ***
 
-* Permite agregar cambios al repositorio
+* Permite guardar los cambios (instantánea)
 **`git commit -m "Descripción"`**
 
 ***
