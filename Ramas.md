@@ -21,7 +21,7 @@
 ***
 
 * Eliminar rama
-**`git branch -d nombre_de_la_rama`** (con cambios fusionados)      |
+**`git branch -d nombre_de_la_rama`**   |
 **`git branch -D nombre_de_la_rama`** (con o sin cambios fusionados)
 
 ***
