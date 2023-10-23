@@ -9,8 +9,9 @@
 
 ***
 
-* Estado del repositorio
+* Muestra que archivos no han sido registrados
 **`git status`**
+**`git status -s`**
 
 ***
 
