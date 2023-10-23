@@ -41,7 +41,7 @@
 * Muestra los cambios en el directorio y ultimo commit
 **`git diff`**  |
 **`git diff archivo.txt`**  |
-**`git diff commit1 commit2`**  |
+**`git diff commit1 commit2`**
 
 ***
 
