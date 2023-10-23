@@ -16,12 +16,12 @@
 **`git .`**
 
 ***
-* Ver historial de commits (confirmaciones)
+* Ver historial de cambios
 **`git log`**
 
 ***
 * Muestra repositorios remotos vinculados
-**`git remote -v`
+**`git remote -v`**
 
 ***
 * Muestra lista de ramas locales
