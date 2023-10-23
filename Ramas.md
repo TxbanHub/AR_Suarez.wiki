@@ -1,6 +1,6 @@
 # Ramas
 
-* Muestra lista de ramas locales
+* Muestra lista de ramas y en que rama estamos
 **`git branch`**
 
 ***
