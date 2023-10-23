@@ -14,20 +14,34 @@
 
 ***
 
+* Agregar archivo
+**`git add archivo.txt`**
+
+***
+
 * Agregar todos los archivos
 **`git .`**
 
 ***
 
+* Permite agregar cambios al repositorio
+**`git commit -m "Descripción"`**
+
+***
+
 * Ver historial de cambios
-**`git log`**
+**`git log`**  |
+**`git --all`**  |
+**`git --all --oneline`**  |
+**`git --all --graph`**  |
+**`git --all nombre_commit_o_rama`**
 
 ***
 
 * Muestra los cambios en el directorio y ultimo commit
-**`git diff`**
-**`git diff archivo.txt`**
-**`git diff commit1 commit2`**
+**`git diff`**  |
+**`git diff archivo.txt`**  |
+**`git diff commit1 commit2`**  |
 
 ***
 
@@ -51,44 +65,35 @@
 
 ***
 
-* Enviar cambios a GitHub
-**`git push origin master`**
+* Crear nueva rama
+**`git branch nombre_de_la_rama`**
 
 ***
 
-**SUBIR PROYECTO - REPOSITORIO LOCAL**
-* Agregar 
-**`git add archivo.txt`**
+* Cambiar de rama
+**`git checkout nombre_de_la_rama`**
 
 ***
 
-* Permite agregar cambios al repositorio
-**`git commit -m "nombre_del_commit"`**
+* Enviar cambios a la rama (main o master)
+**`git push origin master/main`**
 
 ***
 
-* Email de GitHub
-**`git config --global user.email correo_de_GitHub`**
+* Sincronizar cambios (Proyecto colaborativo)
+**`git push`**
 
 ***
 
-* Usuario de GitHub
-**`git config --global user.name user_de_GitHub`**
+* Eliminar cambios pero manteniendo los cambios en el repositorio
+**`git reset --soft HEAD-(NUM de commits a eliminar)`**
 
 ***
 
-***
-
-**REPOSITORIO REMOTO**
-* Indicación para subirlo del R. Local al R. remoto
-**`git branch -M main`**
+* Actualizar rama
+**`git pull origin nombre_de_la_rama`**
 
 ***
 
-* Copiamos el repositorio remoto que nos aparece en GitHub
-**`git remote add origin https://github.com/TxbanHub/AR_Suarez.git`**
-
-***
-
-* Hacer efectivo los cambios
-**`git push origin main`**
+* Fusionar rama
+**`git merge nombre_de_la_rama`**
