@@ -13,12 +13,25 @@
 
 ***
 * Agregar todos los archivos
-**`git . archivos`**
+**`git .`**
 
 ***
 * Ver historial de commits (confirmaciones)
 **`git log`**
 
+***
+* Muestra repositorios remotos vinculados
+**`git remote -v`
+
+***
+* Muestra lista de ramas locales
+**`git branch`**
+
+***
+* Muestra los cambios en el directorio y ultimo commit
+**`git diff`**
+**`git diff archivo.txt`**
+**`git diff commit1 commit2`**
 ***
 * Clonar en GitHub
 **`git clone URL..`**
@@ -30,7 +43,7 @@
 ***
 **SUBIR PROYECTO - REPOSITORIO LOCAL**
 * Agregar 
-**`git add archivo`**
+**`git add archivo.txt`**
 
 ***
 * Permite agregar cambios al repositorio
