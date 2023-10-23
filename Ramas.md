@@ -23,3 +23,18 @@
 * Eliminar rama
 **`git branch -d nombre_de_la_rama`** (con cambios fusionados)      |
 **`git branch -D nombre_de_la_rama`** (con o sin cambios fusionados)
+
+***
+
+* Actualizar rama
+**`git pull origin nombre_de_la_rama`**
+
+***
+
+* Fusionar rama
+**`git merge nombre_de_la_rama`**
+
+***
+
+* Eliminar rama del repositorio remoto
+**`git push origin --delete nombre_de_la_rama`**
