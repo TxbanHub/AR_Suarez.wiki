@@ -116,12 +116,12 @@
 
 ***
 
-* Permite actualizar los cambios del R. Local al R. Remoto
+* Permite actualizar y enviar los archivos del R. Local al R. Remoto
 **`git push`**
 
 ***
 
-* Permite actualizar los cambios del R. Remoto al R. Local
+* Permite actualizar y enviar los archivos del R. Remoto al R. Local
 **`git pull`**
 
 ***
