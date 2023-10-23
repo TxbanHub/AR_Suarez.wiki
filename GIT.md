@@ -11,6 +11,10 @@
 
 * Muestra que archivos no han sido registrados
 **`git status`**
+
+***
+
+*Muestra los archivos modificados
 **`git status -s`**
 
 ***
