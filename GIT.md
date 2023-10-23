@@ -126,10 +126,10 @@
 
 ***
 
-* Eliminar rama del repositorio remoto
-**`git push origin --delete nombre_de_la_rama`**
+* Fusionar rama
+**`git merge nombre_de_la_rama`**
 
 ***
 
-* Fusionar rama
-**`git merge nombre_de_la_rama`**
+* Eliminar rama del repositorio remoto
+**`git push origin --delete nombre_de_la_rama`**
