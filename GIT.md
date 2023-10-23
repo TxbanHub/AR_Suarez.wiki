@@ -129,6 +129,8 @@
 * Actualiza y envia los cambios automáticamente del Remoto->Local o Local->Remoto
 **`git fetch`**
 
+***
+
 * Actualizar rama
 **`git pull origin nombre_de_la_rama`**
 
