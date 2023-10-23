@@ -35,7 +35,7 @@
 
 ***
 
-* Ver historial de cambios
+* Muestra información o historial de cambios
 **`git log`**  |
 **`git --all`**  |
 **`git --all --oneline`**  |
