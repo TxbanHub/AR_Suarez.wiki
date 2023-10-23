@@ -116,8 +116,13 @@
 
 ***
 
-* Sincronizar cambios (Proyecto colaborativo)
+* Permite actualizar los cambios del R. Local al R. Remoto
 **`git push`**
+
+***
+
+* Permite actualizar los cambios del R. Remoto al R. Local
+**`git pull`**
 
 ***
 
