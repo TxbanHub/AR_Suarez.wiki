@@ -46,6 +46,21 @@
 
 ***
 
+* Permite Viajar al commit en específico f52f3da eliminando los cambios o restaurar los archivos
+**`git reset --hard "f52f3da"`**
+
+***
+
+* Viajar a un commit especifico
+**`git reset --hard "f52f3da"`**
+
+***
+
+* Eliminar cambios pero manteniendo los cambios en el repositorio
+**`git reset --soft HEAD-(NUM de commits a eliminar)`**
+
+***
+
 * Editar archivo
 **`nano nombre_del_archivo`**
 
@@ -89,11 +104,6 @@
 
 * Sincronizar cambios (Proyecto colaborativo)
 **`git push`**
-
-***
-
-* Eliminar cambios pero manteniendo los cambios en el repositorio
-**`git reset --soft HEAD-(NUM de commits a eliminar)`**
 
 ***
 
