@@ -40,6 +40,11 @@
 
 ***
 
+* Muestra quien realizo cambios sobre un archivo
+**`git blame nombre_del_archivo`**
+
+***
+
 * Muestra información o historial de cambios
 **`git log`**  |
 **`git --all`**  |
