@@ -20,6 +20,11 @@
 
 ***
 
+* Visualizar configuración inicial
+**`git config --list`**
+
+***
+
 * Agregar archivo
 **`git add archivo.txt`**
 
