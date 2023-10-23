@@ -14,7 +14,7 @@
 
 ***
 
-*Muestra los archivos modificados
+* Muestra los archivos modificados
 **`git status -s`**
 
 ***
